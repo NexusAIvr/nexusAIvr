@@ -7,7 +7,7 @@ NexusAI VR is a web-based Final Year Project (FYP) that integrates multi-model A
 ## Key Features
 - **Multi-AI Comparison:** Submit a single prompt to multiple external LLM APIs and inspect side-by-side responses with isolated per-provider error handling and retry.
 - **Privacy & OCR Screening:** Detect and mask sensitive information (PII) in prompts and supported attachments using OCR before sending data to external AI APIs, without storing raw unmasked text or original attachments.
-- **Text-to-3D Generation:** Submit screened text descriptions to external text-to-3D APIs with asynchronous job tracking (`Queued` → `Processing` → `Complete` / `Failed`).
+- **Text-to-3D Generation:** Submit screened text descriptions to external text-to-3D APIs with asynchronous job tracking.
 - **3D & WebXR Viewing:** Inspect generated 3D assets directly in the browser with Three.js (rotate, zoom, reset view) and optionally enter immersive VR via WebXR on compatible devices and browsers.
 - **Saved History:** Save and reopen past screened comparisons and model metadata from MongoDB without issuing new external AI calls.
 
